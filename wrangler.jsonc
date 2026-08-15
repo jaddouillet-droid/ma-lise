@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ma-lise",
+  "account_id": "cfe71a06d86a45e6cf2aa9b741ba6dfc",
   "compatibility_date": "2026-08-15",
   "assets": {
     "directory": "."
