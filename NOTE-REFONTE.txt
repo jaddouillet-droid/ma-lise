@@ -1,0 +1,13 @@
+MA LISE — note de refonte
+===========================
+
+- Nouvelle direction « La page recousue » : le fil rouge commande désormais la composition et devient or à l'approche de la lettre.
+- Rythme resserré en janvier, silence volontairement long et presque vide, retour progressif de la lumière de Paris à Aix.
+- Nouvelle palette froide, nocturne et solaire ; Bodoni Moda est réservée aux moments intimes, Manrope porte le récit.
+- Polaroïds remplacés par des compositions éditoriales asymétriques, sans filtre sur les souvenirs.
+- Visionneuse plein écran revue comme une interface mobile : glissement latéral, geste vers le bas, clavier et focus restauré.
+- Motion simplifié : retrait des pétales, cœurs au toucher, confettis et musique synthétique afin de laisser le texte respirer.
+- Variantes mobiles, posters, chargement différé des images et chargement des vidéos au lancement conservés.
+- Safe areas, focus visible, mode mouvement réduit et absence de défilement horizontal vérifiés.
+
+Tous les textes, toutes les sections et tous les chemins de médias ont été conservés.
